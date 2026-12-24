@@ -1,26 +1,26 @@
 # AI Bot Revenue Automation — Deep Research & Recommendations
 
-> **Date**: 2026-12-24 · **Author**: Minis research session · **Status**: v1.2
+> **Date**: 2026-12-24 · **Author**: Minis research session · **Status**: v1.3
 > **Companion docs**: `README.md` (agent ecosystem architecture), `ECONOMICS.md`, `IMPACT.md`, `MISSION_CONTROL_BOARD.md`
 > **Scope**: How to leverage AI bots (managed platforms — **Grok Bot**, **Marblism**; tooling — **LowFruits**; plus **Hermes** self-learning agents and open-source repos) to automate **evolving, scalable monthly revenue** — with a flagship deep‑dive on the **niche‑website production line**: continuously self‑learn → build niche sites → monetise → list on website marketplaces.
+
+> **Research update, December 24, 2026** · See [T3 Code and Hermes for paid work](T3_CODE_AUTONOMOUS_REVENUE.md) and [Marblism pricing, integration and authority](MARBLISM_INTEGRATION.md). The base annual charge is **$288**. The earlier cost and exit claims below are planning scenarios. No paid outcomes, search performance, sale multiples or autonomous deployments have been validated for this repository.
 
 ---
 
 ## 1. Executive Summary
 
-The research converges on one thesis:
+**Sell a measurable business outcome.** The three models considered here are a recurring service, an owned asset such as a website, and renovation of an existing business for resale. Estimate the labor, subscriptions, usage allowances, hosting, acquisition and support required for each. Start with one paid, reviewed delivery before investing in additional agents.
 
-**Treat AI bots as salable production capacity, not as tools.** Every workflow a bot can run end‑to‑end on a schedule is either (a) a service you can sell on retainer, (b) a pipeline that feeds a monetisable asset (website/SaaS/audience), or (c) an acquisition/renovation lever for digital assets you flip. The economics are uniquely favourable in 2026 because managed bot platforms bundle compute (Grok Bot, Marblism at $24/yr), niche tooling is cheap (LowFruits from $20.75/mo), and open‑source agent repos make the marginal cost of another revenue bot ≈ $0.
-
-Five evidence streams support this:
+The original proposal draws on five evidence streams.
 
 1. **Education/asset stream** (Digital Investors, eBusiness Institute, Matt & Liz Raad — 353 podcast episodes): ordinary people reach $8K–$50K/month semi‑passive income by buying/renovating websites, now explicitly using **AI as the renovation lever**.
 2. **Managed‑bot stream** (Grok Bot by xAI/SpaceXSI): internal teams report **94% of support tickets solved without a human**, **invoice‑to‑paid in 30 minutes vs 10 days**, **quotes in under 3 minutes vs 3 days** — bots productionise whole job functions 24/7 on their own cloud computers.
 3. **Managed AI‑employee bundle stream** (Marblism): a $24/mo‑yearly bundle of named AI employees (Eva/Sonny/Stan/Penny/Rachel/Walter/Linda) covering inbox, social, lead gen, SEO, reception, website building and legal — with customer‑reported **+60% website traffic**, **+40% lead quality**, **40+ hours/month saved**. Their self‑published *AI Employee Index* benchmarks 9 products across 27 real jobs (Marblism 95.4, Lindy 67.6, Sintra 63.0, OpenAI Dots 59.3, **Grok Bot 58.3**, ChatGPT 56.5, Claude 51.9).
 4. **Niche‑research tooling stream** (LowFruits by AIOSEO): low‑competition keyword discovery from $20.75/mo (3,000 credits) — the exact tool niche‑site builders credit with finding thousands of viable keywords per niche.
-5. **Open‑source + self‑learning stream** (GitHub + this repo): mature agent repos (OpenOutreach ~4.1K⭐, keelead, passive-revenue-suite) plus this repo's **Hermes** always‑on cloud agents, **Mission Control** orchestration and **Board of Directors** governance — the machinery for a *continuously self‑improving* production line.
+5. **Open‑source + self‑learning stream** (GitHub + this repo): mature agent repos (OpenOutreach ~4.1K⭐, keelead, passive-revenue-suite) plus this repo's proposed **Hermes** cloud agents, **Mission Control** orchestration and **Board of Directors** governance — the machinery for a *continuously self‑improving* production line.
 
-**The recommended flagship play (assessed realistically in §5)**: a **niche‑website production line** — LowFruits finds low‑competition keywords → Marblism/Grok/open‑source bots assemble sites and content → Hermes agents + Board run the self‑learning loop (what ranked, what sold, what buyers paid) → sites age 3–9 months to verified earnings → list on Flippa at 30–45× monthly profit, or hold for portfolio cash flow. Bots compress **production cost to near‑zero**; they do **not** compress **ranking time** — the plan is realistic at 6–18 month horizons, not weeks.
+**Niche websites remain a longer-term experiment.** LowFruits can inform keyword research, agents can assist with drafts, and reviewers can track what ranked, converted and earned money. Keep the source and accounts transferable. Treat sale prices and timing as uncertain. For earlier evidence of willingness to pay, evaluate the [managed site-care pilot](T3_CODE_AUTONOMOUS_REVENUE.md#a-paid-workflow-from-demand-to-renewal).
 
 ---
 
@@ -47,7 +47,7 @@ Five evidence streams support this:
 
 **Grok Bot** (xAI/SpaceXSI, launched Aug 2026, beta) gives each Bot **its own cloud computer**. Bots sign into the tools you already use — even platforms without a clean API or MCP — work across apps/inboxes, finish multi‑step jobs end‑to‑end, and only interrupt you when an action needs approval. You message them like a colleague; they remember context, learn your preferences, and get sharper over time. Multiple bots run in parallel (a chief‑of‑staff bot can coordinate specialist bots) and can coordinate in group threads.
 
-**Access**: included with SuperGrok / SuperGrok Plus / SuperGrok Heavy and Cursor Pro/Pro+/Ultra, Cursor Teams tiers; Bot usage is separate from your Grok/Cursor plans. Desktop + iOS. Enterprise waitlist available.
+**Access depends on the account.** Check [Grok Bot entitlements](https://grok.com/help/grok-bot/plans) and [current versus legacy plans](https://grok.com/help/account-and-billing/pricing). Qualifying Grok Build plans include Bot access. Weekly limits and on-demand charges may apply. The [Grok Build provider in T3](https://t3.codes/docs/providers-grok) runs in the local project and has a distinct role.
 
 ### 3.2 Grok Bot — documented capability → revenue impact (official pages)
 
@@ -81,7 +81,7 @@ Five evidence streams support this:
 
 ### 3.6 Marblism — managed AI‑employee bundle ($24/mo yearly)
 
-Marblism positions itself as a **team of named AI employees** covering 27 real business jobs. Named employees: **Eva** (exec assistant), **Sonny** (social media), **Stan** (lead generation), **Penny** (SEO expert), **Rachel** (receptionist), **Walter** (website builder), **Linda** (legal assistant). Includes **50h of work/month, unlimited businesses, unlimited team members, no office drama, no sick days**. Pricing: **$24/mo billed yearly** (the `xmas-60-yearly` promo landing) or $44/mo on monthly billing; 7‑day money‑back; TLS 1.2+/AES‑256, CASA Tier 2 verified, data never used to train models.
+Marblism offers seven AI employees covering inbox, social, sales, SEO, reception, websites and document assistance. Unlimited workspaces and seats draw from **one shared pool of 50 hours per owner per month** on the base plan. [Billing](https://help.marblism.com/en/articles/15361461-marblism-pricing-plans-billing-cadence) is $44 monthly, $99 quarterly or $288 yearly. The [first-purchase refund](https://www.marblism.com/terms-of-service) requires contacting support within seven days. The campaign label alone establishes no further discount. Review the [data policy](https://www.marblism.com/privacy-policy) before enabling client connections.
 
 Their self‑published **AI Employee Index** (bias caveat: vendor research) benchmarks 9 products across 27 jobs — 1 point per job done autonomously, fractions for partial:
 
@@ -101,10 +101,11 @@ Job categories graded: front desk (3 jobs), inbox & calendar (6), finding custom
 
 **Customer‑reported outcomes** (marketing page, treat as directional): +60% website traffic from Penny's content, +40% lead quality from Stan, 100% call response via Rachel managing bookings, >40 hours/month saved by Eva, one founder running **6 companies** with one AI workforce.
 
-**Implications for our playbook**:
-- **Build‑vs‑buy rule**: Marblism when a *standard* SME job function needs covering at lowest cost basis (≈ $2/mo effective) — reception, inbox, social cadence, SEO content cadence, website assembly. Grok Bot when the work is *bespoke*, spans tools without APIs, or must run overnight on your own cloud computer. Self‑host when you need ownership and zero marginal cost.
-- **Digital Advisor pathway**: Marblism as the delivery tool for local‑business retainers — $24/yr cost → $500–2K/mo retainer margin.
-- **Niche‑site line (§5)**: Walter (site assembly) + Penny (SEO content) + Sonny (social distribution) make Marblism the cheapest "assembly crew" for the production line.
+**Implications for the pilot**
+
+- **Build or buy** based on time saved after review and the cost of a verified outcome. Start with native inbox drafts for inbound demand or a Git-based workflow for technical work.
+- **Client service** can include setup and continuing quality review. Subtract delivery, acquisition and support costs from any proposed retainer. The [service example](MARBLISM_INTEGRATION.md#sell-setup-and-ongoing-quality-review) separates client and operator economics.
+- **Niche sites** should remain portable if resale is a goal. Walter hosts the site and [cross-workspace migration requires a rebuild](MARBLISM_INTEGRATION.md#the-website-resale-problem). Use Penny and Sonny for reviewed drafts where useful.
 
 ---
 
@@ -138,7 +139,7 @@ Job categories graded: front desk (3 jobs), inbox & calendar (6), finding custom
 
 ### 5.1 Thesis
 
-This is the **flagship play**: build a self‑improving pipeline that manufactures niche websites, verifies earnings, and sells them on Flippa (or holds them). AI bots compress **production cost to near‑zero**, but they do **not** compress **ranking time**. Realistic horizons: meaningful traffic month 3–9; verified earnings month 4–12; exit month 6–18. It is **semi‑passive once systems run**, not passive overnight.
+The hypothesis is that automation can reduce site production labor. Verify traffic, earnings and transferable control separately. The scenarios below explore a 6–18 month horizon. Many sites may never sell.
 
 ### 5.2 The pipeline stages (who does what)
 
@@ -153,7 +154,7 @@ This is the **flagship play**: build a self‑improving pipeline that manufactur
 | Stage | Tool | Output | Bot/human split |
 |---|---|---|---|
 | **1. Niche & keyword selection** | LowFruits (3k–10k credits/mo) | Keyword clusters ranked by weak-SERP score; niche dossiers (size, monetisation path, buyer appeal) | Hermes bot runs weekly dossier jobs (~2–4 sites/mo per Standard plan); **human** final niche choice |
-| **2. Site assembly** | Marblism Walter (site builder) + domain $10–15 | Live site, structure (pillar + support pages), on‑page SEO basics | Bot builds; **human** picks theme/brand |
+| **2. Site assembly** | Git-managed site for resale, or Walter for a client-owned hosted site | Site source, deployment notes, pages and a tested backup | Agent prepares a preview. Owner approves publication and verifies portability. |
 | **3. Content production** | Marblism Penny / Grok Bot (drafts) + **human QA** (first‑hand editing, fact‑check) | 20–50 articles/site targeting the cluster | Bot drafts (~70–80%); **human** edits/QA (~20–30%) — pure AI spam does **not** rank post‑Helpful‑Content |
 | **4. Publish & index** | Grok Bot routine (sitemap, GSC submission, social announce via Sonny) | Indexed pages, social signals | Bot runs; human approves |
 | **5. Monetise** | Human setup (AdSense/Ezoic where eligible, affiliate links, digital product/email capture) | Revenue flows begin | Mostly human; Grok can chase invoice‑style payments if services offered |
@@ -165,16 +166,16 @@ This is the **flagship play**: build a self‑improving pipeline that manufactur
 
 This repo already defines the layer: **Hermes agents** (persistent cloud AI agents on Abacus AI SuperComputer, ~$10/mo Pro plan, always‑on, frontier models) + **Mission Control** (task routing/scheduling) + **Board of Directors** (Challenge/Audit/Optimize/Scale/Security/Quality agents) + **Obsidian** knowledge base + **IMPACT.md** measurement.
 
-Applied to niche sites, the loop runs like this:
+The proposed niche-site loop has six steps.
 
 1. **Mission Control** schedules the weekly jobs: LowFruits dossier extraction, site builds, content publishing, rank checks, earnings logging.
 2. **Challenge agent** adversarially audits each site's dossier before build ("was the SERP score actually weak?", "is monetisation realistic?"), blocking weak bets early.
 3. **Audit agent** logs immutable records: keyword → content → rank → traffic → revenue per site per month.
 4. **Optimize agent** analyses the log: which clusters ranked fast, which content templates converted, which niches sold at higher multiples, where buyers dropped out.
-5. **Pattern promotion** (per this repo's Self‑Improvement Skill): winning patterns are codified into the next build brief — e.g., "DIY niche with affiliate products converts 2× better than pure ad‑display sites", "sites with email capture sold at +15% multiple".
-6. **Compound effect**: after 6–12 sites, the pipeline knows what sells. Per this repo's economics framing ("pages as tiny employees", compounding revenue assets), each failed site feeds the next — the marginal cost of knowledge ≈ $0 after build‑one.
+5. **Propose a reviewed change** when a repeated correction has supporting evidence. Compare performance on unseen cases and retain the previous skill for rollback.
+6. **Measure learning** using accepted results, correction rates, time, actual costs and recurring contribution on comparable future tasks.
 
-**Bottom line**: the moat isn't any single site. It's the **continuously self‑learning production system** — Hermes agents remember every build, and every site makes the next one cheaper/faster/more likely to sell.
+See the [evaluation and rollback design](T3_CODE_AUTONOMOUS_REVENUE.md#how-the-agent-can-improve-over-time) for a way to test whether retained lessons help the next site.
 
 ### 5.4 Realism check — hard truths you can't bot away
 
@@ -186,11 +187,12 @@ Applied to niche sites, the loop runs like this:
 | "$24/mo Marblism = passive millions" | Marblism is cheap **production capacity**, not a traffic engine. It assembles and publishes; ranking and buyer trust still require time and quality. |
 | "LowFruits guarantees rankings" | No. It surfaces *opportunity* (weak SERPs). Execution, quality, and time still decide rank. |
 
-**What is genuinely realistic**:
-- Build cost per site with this stack: domain ~$12/yr + hosting $5–20/mo + amortised LowFruits ~$5–10 + Marblism ~$2/mo ≈ **$50–150 per site** (plus your editing time).
-- If a site reaches **$100–500/mo net profit** within 6–12 months (realistic for a low‑competition niche with affiliate + display), it lists at ~**30–45×** → **$3K–22K exit**.
-- Portfolio math (realistic scenario): 12 sites/year, ~40–50% hit targets → 5–6 sellable sites × ~$200/mo avg ≈ $1K/mo portfolio cash flow; combined sale value $15–45K/year if you flip instead of hold.
-- Timeline to first exit: **month 6–12** minimum; to a healthy portfolio: **12–18 months**.
+**Illustrative assumptions to validate**
+
+- Allocate Marblism by measured usage or a documented sharing assumption. The annual base plan averages $24 per month for the owner. Only twelve equally weighted sites within the same allowance would average $2 each per month under that split. Add domain, hosting, research, review and maintenance across the full holding period.
+- A site earning $100–500 per month at a hypothetical 30–45× multiple would imply a gross price of $3,000–22,500. Neither earnings nor a buyer at that price are assured.
+- Illustrative portfolio math. Five sites earning $200 each per month would yield $1,000 per month before shared overhead or losses on failed sites. A sale removes the sold site's future cash flow.
+- Allow for a long evidence window and the possibility of no exit.
 - This is **semi‑passive income** (a few hours/week once systems run), not a weekend windfall.
 
 ### 5.5 Risks in this specific plan
@@ -236,14 +238,15 @@ Two ways to get sellable assets, both covered by this plan:
 | **Finance‑ops line** | Invoice matching, approval chasing | $500–$2K/mo | Grok Invoice/Payment Bot pattern |
 | **Content/SEO line** | Recap decks, brand digests, content calendars | $800–$2.5K/mo | Marblism Penny/Sonny; Overheard |
 | **Lead‑enrichment service** | Qualified lead lists | $2–$10/lead (OpenOutreach hosted rate) | OpenOutreach / keelead |
-| **Niche‑site flip** | Build → age → verify → list | Build cost $50–150/site → exit $3K–$22K per sellable site | §5 production line (LowFruits + Marblism + Hermes) |
+| **Niche‑site flip** | Build → measure → verify → assess transfer | Use actual holding costs and documented earnings. Exclude unverified exit proceeds. | §5 production line (LowFruits + optional drafting tools + Hermes) |
 | **Buy‑renovate‑flip** | Buy $2–10K Flippa site → renovate → relist | Target 1.5–3× on renovation | Flippa + bot renovation crew |
 | **Micro‑SaaS / productised bot** | Prompt packs, extensions, template bots | $19–$47 one‑time / $9–29/mo | `passive-revenue-suite` patterns |
 
-**Unit‑economics sanity checks**:
-- Retainer line: 3 clients × $2K = $6K MRR at ~4–6 bot‑hours/client/week; break‑even at 1–2 clients per stack.
-- Niche‑site line: research amortised ~$5–10/site (LowFruits Standard across 3 sites/mo); production ~$50–150/site; a single $200/mo-profit site at 35× = $7K exit — i.e., **each successful site repays the entire month's tooling bill**.
-- Portfolio target (12–18 months): 5–6 producing sites ≈ $1K/mo semi‑passive + $15–45K/year in flips.
+**Scenarios for validation**
+
+- Three retained clients at $2,000 per month would generate $6,000 in monthly recurring revenue. Break-even depends on the actual cost of acquiring and serving them.
+- Niche-site illustration only. At $200 monthly profit a hypothetical 35× purchase price is $7,000 before fees. Include unsuccessful sites and holding costs when calculating portfolio returns.
+- Count operating receipts only while a site is owned. Track net sale proceeds separately.
 
 ---
 
@@ -272,9 +275,10 @@ The revenue flywheel wires those to the four external tools:
               └────────────────┘
 ```
 
-**Divisions of labour**:
+**Divisions of labour**
+
 - **LowFruits**: keyword/SERP research (data).
-- **Marblism**: cheap assembly + always‑on employee tasks (site build, content cadence, social, reception).
+- **Marblism** can support inbox and marketing workflows within the shared allowance. Verify capabilities and handoff requirements for each client.
 - **Grok Bot**: bespoke, cross‑tool jobs (overnight SDR batch, listing management, buyer‑packet prep, workflow routines).
 - **Hermes agents + Board**: orchestration, self‑learning memory, quality gates, portfolio governance — the "brain" that turns many sites into a compounding production system.
 - **Humans**: final quality approvals, niche selection, buyer relationships.
@@ -283,13 +287,13 @@ The revenue flywheel wires those to the four external tools:
 
 ## 9. 30/60/90‑Day Execution Roadmap
 
-**Days 0–7**: set up LowFruits Standard ($20.75/mo), Marblism ($24/mo yearly), Grok Bot access, and Hermes/Mission Control (or local equivalents). Run one dossier job: pick a seed keyword, extract low‑competition keywords via LowFruits, choose one cluster (human picks), build a site with Marblism Walter, generate 20+ drafts with Penny + Grok, add email capture, publish.
+**Days 0–7** — Validate one niche or one buyer problem. Build one example using existing access. Calculate a cost ceiling before adding paid plans and verify who would own the domain, site, data and accounts.
 
-**Days 8–30**: iterate the pipeline on 1–2 sites (human QA on content). Add the outbound SDR line (Grok) as a separate retainer to fund and learn. Track per‑site: keywords → rankings → traffic → revenue.
+**Days 8–30** — Evaluate one site with human review. Track source, organic visits, conversions, collected revenue and costs. Compare one candidate improvement against the baseline.
 
-**Days 31–60**: add the second and third sites (scale via the self‑learning loop: reuse winning patterns). By day 60 you should have 2–3 aged sites with meaningful traffic and some revenue. Add Flippa listing prep (buyer packet, GA/P&L).
+**Days 31–60** — Audit quality, repeatability, transferable ownership and cash flow. Add a second site only if the observed results justify the cost.
 
-**Days 61–90**: produce the first exit (list the best-aged site; if not yet $100–500/mo, keep aging), evaluate the pipeline (did it learn?), and reinvest.
+**Days 61–90** — Decide whether to continue, revise or stop. Prepare ownership and earnings evidence if available. Defer any listing to a separate owner decision after verifying the actual performance history.
 
 ---
 
@@ -307,11 +311,11 @@ The revenue flywheel wires those to the four external tools:
 
 ## 11. Top 10 Recommendations
 
-1. **Start with LowFruits** to find real low‑competition niches; do one site at a time (human picks the first, then the system does).
-2. **Use Marblism** for cheap assembly (Walter site build, Penny SEO content cadence, Sonny social).
+1. **Validate a real buyer problem** before committing to keyword tools or building a second site.
+2. **Evaluate Marblism** on one recurring task and measure accepted work per hour before committing annually.
 3. **Add a human edit/QA gate** on all AI content — this is the non‑negotiable quality control that lets sites rank and sell.
-4. **Deploy Grok Bot** for bespoke cross‑tool routines (overnight outbound, listing prep, workflow learning).
-5. **Run the self‑learning loop** via this repo's Hermes/Mission Control/Board + Obsidian + IMPACT — log every site, keyword, rank, revenue.
+4. **Use Grok Bot selectively** for reviewed cross-tool preparation. Keep outreach, publication and financial actions behind explicit approval.
+5. **Evaluate one learning cycle** with verified outcomes before automating additional workflows.
 6. **Age before selling** — 3–6+ months of verified earnings; list on Flippa at ~30–45× monthly net profit (content sites).
 7. **Diversify revenue** (affiliate + digital product + email capture) to survive Google updates and raise sale multiples.
 8. **Keep legal/ToS hygiene** — disclosure of AI‑assisted content, no spam outbound, approval gates everywhere money moves.

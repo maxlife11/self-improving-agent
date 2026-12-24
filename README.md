@@ -2,6 +2,14 @@
 
 This repository documents a complete agent architecture combining **OpenMinis** (local/mobile AI agent) and **Hermes agents** (cloud-based persistent AI agents) on the **Abacus AI SuperComputer** platform, with **Mission Control** orchestration and **Board of Directors** governance.
 
+## Research update · December 24, 2026
+
+The architecture below is a proposal. The latest research describes two pilots and the evidence needed to continue each one.
+
+- [T3 Code, Hermes and autonomous revenue](T3_CODE_AUTONOMOUS_REVENUE.md) covers a paid website maintenance service, workflow recovery, payment verification and how to evaluate skill improvements.
+- [Marblism integration and buying decision](MARBLISM_INTEGRATION.md) compares Hermes, ChatGPT, Grok Bot and Grok Build, including shared capacity, approvals, website transfer and the economics of an inbound service.
+- [Revenue automation research](AI_BOT_REVENUE_AUTOMATION.md) preserves the wider niche-site thesis with corrected Marblism costs and an evidence-based 90-day review.
+
 ## Overview
 
 ### Primary Components
